@@ -1,16 +1,179 @@
-# React + Vite
+# 💰 Expense Management Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 🚀 A modern and responsive **Expense Management Frontend Application** built with **React.js** and **React Bootstrap**, designed to help users manage daily transactions, monitor balances, and track savings with ease.
 
-Currently, two official plugins are available:
+🔗 This frontend is fully integrated with **PHP APIs** for:
+- 👤 Account creation
+- 🔐 Login authentication
+- 💳 Transaction management
+- 📊 Dashboard balance updates
+- 📝 Transaction history
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 Project Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📊 Dashboard
+![Dashboard](./src/assets/Dashboard.png)
 
-## Expanding the ESLint configuration
+### 🔐 Login Page
+![Login](./src/assets/login.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 💳 Credit Module
+![Credit](./src/assets/credit.png)
+
+### 💸 Debit Module
+![Debit](./src/assets/debit.png)
+
+### 👤 Create Account
+![Create Account](./src/assets/create-account.png)
+
+---
+
+## 📌 Overview
+This project is built for users who want to manage their **daily income, expenses, deposits, and balance records** efficiently in one dashboard.
+
+### ✅ Core Modules
+- 🔐 Secure account creation
+- 🔑 User login
+- 📊 Personal dashboard
+- 💵 Opening balance setup
+- 📈 Credit tracking
+- 💸 Deposit / debit management
+- 📜 Transaction history
+- 📝 Daily notes management
+- 🔗 PHP API integration
+
+---
+
+## ✨ Main Features
+
+### 👤 Create Account
+Users can create a secure account by entering:
+- 👤 Full Name
+- 📱 Mobile Number
+- 💵 Initial Opening Balance
+
+The frontend sends data to **PHP API endpoints**, which store user information in the backend database.
+
+---
+
+### 🔐 Login System
+Registered users can securely log in using:
+- 📱 Mobile Number
+
+After successful API authentication, users are redirected to the **dashboard page**.
+
+---
+
+### 📊 Dashboard
+The dashboard provides a complete financial summary in one place.
+
+#### 💵 Opening Balance
+Displays the initial balance entered during account creation.
+
+#### 📈 Credit
+Shows all incoming money such as:
+- 💼 Salary
+- 💳 Payments received
+- ➕ Added funds
+- 🔄 Refunds
+
+#### 💸 Debit
+Tracks all outgoing money:
+- 🛒 Shopping
+- 💡 Bills
+- 🍔 Daily expenses
+- 🏧 Withdrawals
+- 🔁 Transfers
+
+#### 📜 Transaction History
+Complete record of:
+- 📅 Date
+- 📝 Notes
+- 📈 Credit amount
+- 💸 Debit amount
+- 💰 Remaining balance
+
+This helps users easily track every money movement.
+
+---
+
+## 🗂️ File Structure
+
+```bash
+ExpenceManagement/
+│── public/
+│── src/
+│   ├── assets/
+│   │   ├── dashboard.png
+│   │   ├── login.png
+│   │   ├── credit.png
+│   │   ├── debit.png
+│   │   └── create-account.png
+│   │
+│   ├── components/
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Dashboard.jsx
+│   │   └── AuthContext.jsx
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+│── package.json
+│── README.md
+```
+
+---
+
+## 🛠️ Tech Stack
+- ⚛️ **Frontend:** React.js
+- 🎨 **UI Library:** React Bootstrap + Bootstrap 5
+- 🔗 **API Integration:** PHP APIs
+- 🌐 **HTTP Client:** Axios
+- 🗄️ **Database:** PostgreSQL (Backend)
+- ☁️ **Hosting:** Netlify
+- 🧑‍💻 **Version Control:** GitHub
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/Avi95735/ExpenceManagement.git
+cd ExpenceManagement
+npm install
+npm run dev
+```
+
+---
+
+## 🎯 Purpose of Project
+This project is useful for:
+- 💰 Personal expense tracking
+- 📜 Daily transaction records
+- 📊 Balance monitoring
+- 🔗 PHP API integration practice
+- ⚛️ React Bootstrap dashboard development
+- 💼 Portfolio showcase
+
+---
+
+## 🌟 Future Improvements
+- 📅 Monthly expense reports
+- 📈 Charts and analytics
+- 📤 Export transaction PDF
+- 🌙 Dark mode UI
+- 🔔 Notification alerts
+
+---
+
+## 👨‍💻 Author
+**Avinash Kumar**  
+🔗 GitHub: https://github.com/Avi95735
+
+---
+
+## ⭐ Support
+If you like this project, please give it a **star ⭐ on GitHub**.
