@@ -17,16 +17,16 @@
 ![Dashboard](./src/assets/Dashboard.png)
 
 ### 🔐 Login Page
-![Login](./src/assets/login.png)
+![Login](./src/assets/Login.png)
 
 ### 💳 Credit Module
-![Credit](./src/assets/credit.png)
+![Credit](./src/assets/Creadit.png)
 
 ### 💸 Debit Module
-![Debit](./src/assets/debit.png)
+![Debit](./src/assets/Debit.png)
 
 ### 👤 Create Account
-![Create Account](./src/assets/create-account.png)
+![Create Account](./src/assets/CreateAccount.png)
 
 ---
 
